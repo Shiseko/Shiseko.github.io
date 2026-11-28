@@ -1,4 +1,4 @@
-![Profile](./MyProfile.jpg)
+![Profile](./Picture/MyProfile.jpg)
 ## Name
 - Piyakorn Kachanont
 - pukan
