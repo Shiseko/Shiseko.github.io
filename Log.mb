@@ -1,0 +1,15 @@
+# Log
+
+**Log** คือ บันทึกข้อมูลเหตุการณ์และการกระทำต่าง ๆ ที่เกิดขึ้นภายในระบบคอมพิวเตอร์ แอปพลิเคชัน หรือเครือข่าย ซึ่งอยู่ในหมวดหมู่การตรวจสอบและเฝ้าระวังความปลอดภัย (Security Monitoring & Auditing)
+
+---
+
+## Definitions
+
+- **ตาม [CISSP](https://www.isc2.org/certifications/cissp/cissp-student-glossary) :**
+  > "A record of actions and events that have taken place on a computer system."  
+
+- **ตาม [Glossary](https://csrc.nist.gov/glossary/term/log) :**
+  > "A record of the events occurring within an organization's systems and networks."  
+
+---
