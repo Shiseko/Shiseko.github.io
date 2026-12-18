@@ -8,10 +8,10 @@
 4. [นายมาวิน บุญศรี 6730200308](https://Mawinbosri.github.io/smoke-detector-and-automated-data-backup-restore)
 
 # 1. Smoke Detector (เครื่องตรวจจับควันไฟ)
-[กดเพื่อไปดูข้อมูล | Click tee nee kub](https://k400000.github.io/smoke-detector)
+[กดเพื่อไปดูข้อมูล | Click tee nee kub](https://Shiseko.github.io/smoke-detector)
 
 # 2. Automated Data Backup & Restore (ระบบสำรองและกู้คืนข้อมูลอัตโนมัติ)
-[กดเพื่อไปดูข้อมูล | Click tee nee kub](https://k400000.github.io/automated-data-backup-restore)
+[กดเพื่อไปดูข้อมูล | Click tee nee kub](https://Shiseko.github.io/automated-data-backup-restore)
 
 ---
 
