@@ -1,6 +1,6 @@
 # Security Controls in Daily Life
-- Github page ของ Piyakorn Kachanont 
-
+- Github page ของ Piyakorn Kachanont 6730200227
+  
 ## สมาชิกกลุ่ม (Group Members) & สามารถกดที่ชื่อและจะ link ไปหา github page ของแต่ละคนเลยครับ
 1. นายสุพศิน ตำพะแย 6730200359 [Security1: Smoke Detector](https://k400000.github.io/smoke-detector) [Security2: Automated data backup restore](https://k400000.github.io/automated-data-backup-restore)
 2. นายกิตติชัย กุลจารุหิรัณย์ 6730200421 [Security1: Smoke Detector](https://kittikul00.github.io/smoke-detector) [Security2: Automated data backup restore](https://kittikul00.github.io/automated-data-backup-restore)
